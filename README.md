@@ -2,6 +2,9 @@
 
 GLISP is an open-source AI framework designed to advance the molecular diagnosis of adult diffuse glioma using whole-slide histopathology images. Incorporating multiple-instance learning, GLISP enables the prediction of key genetic events from standard hematoxylin and eosin (H&E) sections, streamlining and augmenting molecular testing in neuro-oncology.
 
+![GLISP AI Framework Overview](logo/logo.jpg "GLISP AI Framework")
+
+
 ## Key Features
 
 - Automated prediction of nine major glioma genetic alterations:
